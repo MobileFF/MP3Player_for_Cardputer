@@ -1,0 +1,14 @@
+# Arduino / arduino-cli build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.partitions.bin
+
+# arduino-cli local config (installed via build.sh setup)
+.arduino15/
+
+# OS files
+.DS_Store
+Thumbs.db
