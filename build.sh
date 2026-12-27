@@ -27,7 +27,7 @@ cmd_setup() {
 
   # 必要ライブラリ(依存のM5Unified/M5GFXも自動解決される)
   arduino-cli lib install "M5Cardputer"
-  arduino-cli lib install "M5Unit-AudioPlayer"
+  arduino-cli lib install "M5UnitAudioPlayer"
 }
 
 cmd_compile() {
